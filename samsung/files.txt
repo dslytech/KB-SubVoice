@@ -1,0 +1,6 @@
+config.js
+config.xml
+icon.png
+index.html
+main.js
+style.css
